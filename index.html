@@ -10,9 +10,20 @@
 </head>
 <body>
 
-<header>
-    <div class="container">
+<header class="header">
+    <div class="container header__container">
+        <a href="#" class="header__logo"><img src="assets/images/logo.svg" alt="Логотип"></a>
 
+        <nav class="header__controls">
+            <a href="#" class="header__link">Каталог мероприятий</a>
+            <a href="#" class="header__link">Бронирование</a>
+        </nav>
+
+        <div class="header__currency">
+            <button class="header__currency-btn header__currency-btn--active" data-currency="RUB" type="button">₽
+            </button>
+            <button class="header__currency-btn" data-currency="USD" type="button">$</button>
+        </div>
     </div>
 </header>
 

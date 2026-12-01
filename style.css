@@ -6,10 +6,88 @@
 
 @font-face {
     font-family: 'yauzatygra';
-    src: url('/assets/fonts/yauzatygra.ttf');
-    font-weight: normal;
+    src: url('assets/fonts/yauzatygra.ttf');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('assets/fonts/Manrope-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('assets/fonts/Manrope-SemiBold.ttf');
+    font-weight: 600;
 }
 
 body {
-    font-family: 'yauzatygra', sans-serif;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+}
+
+.header {
+    margin: 25px 0 60px 0;
+}
+
+.container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+.header__logo {
+    margin-right: auto;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    gap: 97px;
+}
+
+.header__controls {
+    display: flex;
+    gap: 25px;
+}
+
+.header__link {
+    font-size: 20px;
+    line-height: 27px;
+    color: #1F1F1F;
+    text-decoration: none;
+}
+
+.header__currency {
+    width: 74px;
+    height: 34px;
+    background: #F9F5F1;
+    border-radius: 17px;
+    padding: 0 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__currency-btn {
+    border: none;
+    background: transparent;
+    width: 32px;
+    height: 32px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 27px;
+    color: #1F1F1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: ease-in 0.2s;
+    border-radius: 50%;
+}
+
+.header__currency-btn--active {
+    background: #890D08;
+    color: #fff;
 }
