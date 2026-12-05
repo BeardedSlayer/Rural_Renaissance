@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Кулинарный мастер-класс с пекарем",
+    "imgSrc": "assets/images/photo1.png",
+    "duration": 1,
+    "location": "д. Речная",
+    "price": {
+      "RUB": 3200,
+      "USD": 40
+    }
+  },
+  {
+    "id": 2,
+    "title": "История гончарного ремесла с мастер-классом",
+    "imgSrc": "assets/images/photo2.png",
+    "duration": 3,
+    "location": "д. Горянка",
+    "price": {
+      "RUB": 15000,
+      "USD": 182
+    }
+  },
+  {
+    "id": 3,
+    "title": "Конная прогулка на хутор Белый",
+    "imgSrc": "assets/images/photo3.png",
+    "duration": 1,
+    "location": "д. Горянка",
+    "price": {
+      "RUB": 6000,
+      "USD": 72
+    }
+  },
+  {
+    "id": 4,
+    "title": "Экскурсия по этно-культурному комплексу",
+    "imgSrc": "assets/images/photo4.png",
+    "duration": 1,
+    "location": "д. Наносы",
+    "price": {
+      "RUB": 4500,
+      "USD": 56
+    }
+  },
+  {
+    "id": 5,
+    "title": "SPA-отдых с парением в русской бане",
+    "imgSrc": "assets/images/photo5.png",
+    "duration": 2,
+    "location": "д. Горянка",
+    "price": {
+      "RUB": 9500,
+      "USD": 116
+    }
+  },
+  {
+    "id": 6,
+    "title": "Экскурсия на сыроварню и пивоварню",
+    "imgSrc": "assets/images/photo6.png",
+    "duration": 1,
+    "location": "пос. Октябрьский",
+    "price": {
+      "RUB": 4500,
+      "USD": 56
+    }
+  },
+  {
+    "id": 7,
+    "title": "Отдых в усадебном комплексе",
+    "imgSrc": "assets/images/photo7.png",
+    "duration": 3,
+    "location": "пос. Заречный",
+    "price": {
+      "RUB": 13000,
+      "USD": 158
+    }
+  },
+  {
+    "id": 8,
+    "title": "Экскурсия по дворянскому миру России",
+    "imgSrc": "assets/images/photo8.png",
+    "duration": 1,
+    "location": "Владимирская обл.",
+    "price": {
+      "RUB": 7500,
+      "USD": 92
+    }
+  },
+  {
+    "id": 9,
+    "title": "Мастер-класс по хлебопечению",
+    "imgSrc": "assets/images/photo9.png",
+    "duration": 1,
+    "location": "д. Горянка",
+    "price": {
+      "RUB": 5500,
+      "USD": 68
+    }
+  },
+  {
+    "id": 10,
+    "title": "Экскурсия в музей самоваров",
+    "imgSrc": "assets/images/photo10.png",
+    "duration": 1,
+    "location": "д. Наносы",
+    "price": {
+      "RUB": 4500,
+      "USD": 56
+    }
+  },
+  {
+    "id": 11,
+    "title": "Встреча с травником и сбор лекарственных трав",
+    "imgSrc": "assets/images/photo11.png",
+    "duration": 1,
+    "location": "Аптекарский сад",
+    "price": {
+      "RUB": 5500,
+      "USD": 68
+    }
+  },
+  {
+    "id": 12,
+    "title": "SPA-программа с отдыхом на сеновале",
+    "imgSrc": "assets/images/photo12.png",
+    "duration": 3,
+    "location": "пос. Заречный",
+    "price": {
+      "RUB": 12000,
+      "USD": 146
+    }
+  }
+]

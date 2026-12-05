@@ -5,7 +5,7 @@
 }
 
 @font-face {
-    font-family: 'yauzatygra';
+    font-family: 'Yauza TYGRA';
     src: url('assets/fonts/yauzatygra.ttf');
     font-weight: 300;
 }
@@ -32,7 +32,7 @@ body {
 }
 
 .container {
-    max-width: 1160px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 0 1.25rem;
 }
@@ -90,4 +90,55 @@ body {
 .header__currency-btn--active {
     background: #890D08;
     color: #fff;
+}
+
+.hero__container {
+    display: flex;
+    gap: 20px;
+}
+
+.hero__info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 472px;
+}
+
+.hero__title {
+    font-family: 'Yauza TYGRA', sans-serif;
+    font-weight: 300;
+    font-size: 86px;
+    color: #1F1F1F;
+}
+
+.hero__overview {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 27px;
+    color: #1F1F1F;
+}
+
+.button {
+    width: 295px;
+    height: 64px;
+    background: #890D08;
+    border-radius: 50px;
+    font-size: 20px;
+    line-height: 27px;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    transition: ease-in 0.2s;
+}
+
+.button:hover {
+    transform: scale(1.03);
+}
+
+.hero__img {
+    width: 668px;
+    height: 667px;
+    border-radius: 40px;
+    object-fit: cover;
 }
