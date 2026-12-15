@@ -1,0 +1,17 @@
+{
+  "name": "rural_renaissance",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeardedSlayer/Rural_Renaissance.git"
+  },
+  "private": true,
+  "dependencies": {
+    "@splidejs/splide": "^4.1.4"
+  }
+}
